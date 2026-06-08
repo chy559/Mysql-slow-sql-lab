@@ -17,7 +17,7 @@ services:
       - --log-queries-not-using-indexes=ON
       - --performance-schema=ON
     ports:
-      - "3306:3306"
+      - "33706:3306"
     volumes:
       - mysql_data:/var/lib/mysql
       - ./sql:/sql:ro

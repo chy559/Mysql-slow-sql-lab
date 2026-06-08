@@ -12,11 +12,13 @@ docker compose up -d
 
 ```text
 host: 127.0.0.1
-port: 3306
+port: 3307
 database: mysql_exercise
 user: root
 password: root123456
 ```
+
+如果你本机也装了 MySQL，请注意：Docker 容器映射到宿主机的端口是 `3307`，容器内部仍然是 `3306`。也就是说，Navicat、DataGrip、DBeaver 等客户端连接这个实验库时应该使用 `127.0.0.1:3307`，不要用本机 MySQL 常用的 `3306`。
 
 进入容器里的 MySQL：
 
